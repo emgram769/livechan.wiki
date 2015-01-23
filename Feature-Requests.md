@@ -9,3 +9,6 @@ Potential use cases: IRC bot to relay to an IRC channel, Tox bot, custom website
 
 ### General API
 To create mobile or desktop applications.
+
+### Board Specific UserID
+Apply unique salt per board to prevent cross-board profiling of users by channel owners.  Permit global mods to view unsalted ID/IP.
